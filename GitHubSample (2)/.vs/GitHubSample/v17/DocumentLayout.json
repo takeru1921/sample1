@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\sample1\\GitHubSample (2)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13AE12BC-D883-4C51-8CD2-A2DEAD8F4132}|GitHubSample\\GitHubSample.vcxproj|D:\\sample1\\GitHubSample (2)\\GitHubSample\\GitHubSample.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{13AE12BC-D883-4C51-8CD2-A2DEAD8F4132}|GitHubSample\\GitHubSample.vcxproj|solutionrelative:GitHubSample\\GitHubSample.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GitHubSample.cpp",
+              "DocumentMoniker": "D:\\sample1\\GitHubSample (2)\\GitHubSample\\GitHubSample.cpp",
+              "RelativeDocumentMoniker": "GitHubSample\\GitHubSample.cpp",
+              "ToolTip": "D:\\sample1\\GitHubSample (2)\\GitHubSample\\GitHubSample.cpp",
+              "RelativeToolTip": "GitHubSample\\GitHubSample.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-04T06:39:21.783Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
